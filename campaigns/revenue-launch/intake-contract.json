@@ -1,0 +1,69 @@
+{
+  "status": "specification_only_no_backend_connected",
+  "required_shared_fields": [
+    "business_id",
+    "name",
+    "email",
+    "contact_consent"
+  ],
+  "tracking_fields": [
+    "utm_source",
+    "utm_medium",
+    "utm_campaign",
+    "creative_id",
+    "listing_id"
+  ],
+  "rules": [
+    "Validate allowed business_id server-side",
+    "Collect only information needed for initial inquiry; no identity, credit or bank documents",
+    "Keep individual inquiries out of public repository and analytics events",
+    "Display sent/received confirmation only after durable server acceptance with an inquiry ID",
+    "Show recoverable error on failure; do not erase entered values or claim delivery",
+    "Route manufacturer requests to Saul for review; do not auto-forward customer data",
+    "Keep housing, retail, agriculture and GOPC records separated by business",
+    "Test submission, assigned owner, retrieval and response before publishing destination links"
+  ],
+  "business_fields": {
+    "enjoybaja": [
+      "name",
+      "email",
+      "preferred_contact",
+      "property_id_or_location",
+      "budget_range",
+      "purchase_timeline",
+      "tour_request",
+      "contact_consent"
+    ],
+    "meyenberg": [
+      "name",
+      "business_email",
+      "hotel_company",
+      "product_type",
+      "quantity",
+      "logo_available",
+      "delivery_location",
+      "required_date",
+      "contact_consent"
+    ],
+    "arthaus": [
+      "name",
+      "email",
+      "artwork_reference",
+      "size",
+      "framing",
+      "quantity",
+      "shipping_destination",
+      "contact_consent"
+    ],
+    "media-factory": [
+      "name",
+      "business_email",
+      "company",
+      "website",
+      "requested_languages",
+      "platforms",
+      "service_interest",
+      "contact_consent"
+    ]
+  }
+}

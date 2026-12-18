@@ -1,0 +1,208 @@
+{
+  "version": 1,
+  "date": "2026-12-18",
+  "status": "draft_not_live",
+  "offers": [
+    {
+      "id": "enjoybaja",
+      "brand": "EnjoyBaja",
+      "offer": "Property discovery and showing inquiries",
+      "audience": "Buyers exploring Mexico property",
+      "income": "Compensation only under documented applicable brokerage/referral arrangements",
+      "channels": [
+        "YouTube",
+        "Instagram",
+        "Facebook"
+      ],
+      "destination": "https://enjoybaja.com",
+      "intake": [
+        "name",
+        "email",
+        "preferred_contact",
+        "property_id_or_location",
+        "budget_range",
+        "purchase_timeline",
+        "tour_request",
+        "contact_consent"
+      ],
+      "status": "campaign draft; property feed, listing permissions, intake delivery and social account access unverified",
+      "priority": 1
+    },
+    {
+      "id": "meyenberg",
+      "brand": "Meyenberg hospitality",
+      "offer": "Hotel logo garments, bathrobes and slippers/sandals",
+      "audience": "Hotel owners, purchasing managers, spas and resorts",
+      "income": "Wholesale margin or agreed sales commission; terms unverified",
+      "channels": [
+        "LinkedIn",
+        "Instagram",
+        "Facebook"
+      ],
+      "destination": "meyenberg-hotel-sales.html",
+      "intake": [
+        "name",
+        "business_email",
+        "hotel_company",
+        "product_type",
+        "quantity",
+        "logo_available",
+        "delivery_location",
+        "required_date",
+        "contact_consent"
+      ],
+      "status": "existing HTML/catalog/photos found; user confirms manufacturer; quote and fulfillment terms require verification",
+      "priority": 1
+    },
+    {
+      "id": "arthaus",
+      "brand": "ArtHaus",
+      "offer": "Art reproductions and decor inquiries",
+      "audience": "Art buyers, interior designers and hospitality buyers",
+      "income": "Documented retail margin or supplier commission",
+      "channels": [
+        "Instagram",
+        "Facebook",
+        "YouTube"
+      ],
+      "destination": "arthaus.html",
+      "intake": [
+        "name",
+        "email",
+        "artwork_reference",
+        "size",
+        "framing",
+        "quantity",
+        "shipping_destination",
+        "contact_consent"
+      ],
+      "status": "existing HTML found; reproduction rights, catalog, prices, availability and fulfillment unverified",
+      "priority": 1
+    },
+    {
+      "id": "media-factory",
+      "brand": "Media Factory",
+      "offer": "Bilingual video and social-content service",
+      "audience": "Mortgage brokers and independent loan officers first",
+      "income": "Proposed $250 pilot; $750 monthly; $150 setup",
+      "channels": [
+        "LinkedIn",
+        "Facebook",
+        "existing professional network"
+      ],
+      "destination": null,
+      "intake": [
+        "name",
+        "business_email",
+        "company",
+        "website",
+        "requested_languages",
+        "platforms",
+        "service_interest",
+        "contact_consent"
+      ],
+      "status": "proposal prepared; landing page, checkout and client onboarding pending",
+      "priority": 1
+    },
+    {
+      "id": "globamora",
+      "brand": "GlobAmora",
+      "offer": "Retail product departments and approved supplier catalog",
+      "audience": "Consumers by product category",
+      "income": "Retail margin or approved affiliate commissions",
+      "channels": [
+        "Instagram",
+        "Facebook",
+        "YouTube"
+      ],
+      "destination": null,
+      "status": "store location, checkout, supplier credentials and agreements unverified",
+      "priority": 2
+    },
+    {
+      "id": "financelend",
+      "brand": "FinanceLend",
+      "offer": "Mortgage and financing scenario intake",
+      "audience": "Borrowers and referral professionals",
+      "income": "Permitted compensation under current sponsor and partner arrangements",
+      "channels": [
+        "Facebook",
+        "Instagram",
+        "YouTube"
+      ],
+      "destination": "https://financelend.me",
+      "status": "existing business; verify current disclosures, secure intake and partner terms",
+      "priority": 2
+    },
+    {
+      "id": "produce",
+      "brand": "Mexausa produce sourcing",
+      "offer": "Produce sourcing and trade coordination",
+      "audience": "Produce buyers, importers, distributors and growers",
+      "income": "Documented transaction margin or brokerage terms",
+      "channels": [
+        "LinkedIn",
+        "professional contacts"
+      ],
+      "destination": "https://mexausafg.com",
+      "status": "prior operating activity; verify available supply and current deal terms",
+      "priority": 2
+    },
+    {
+      "id": "auditdna-loaf",
+      "brand": "AuditDNA / LOAF",
+      "offer": "Agriculture intelligence and traceability service pilots",
+      "audience": "Growers, packers and shippers",
+      "income": "Paid pilot or subscription after scope validation",
+      "channels": [
+        "LinkedIn",
+        "industry contacts"
+      ],
+      "destination": "https://loaf.mexausafg.com",
+      "status": "existing platform; delivery capabilities and paid package need verification",
+      "priority": 2
+    },
+    {
+      "id": "crm-automation",
+      "brand": "CRM and workflow services",
+      "offer": "Customer intake and follow-up implementation",
+      "audience": "Small businesses and professional teams",
+      "income": "Scoped implementation fee and optional maintenance",
+      "channels": [
+        "LinkedIn",
+        "professional contacts"
+      ],
+      "destination": null,
+      "status": "prior capability; saleable scope, consent controls and delivery tests pending",
+      "priority": 2
+    },
+    {
+      "id": "agrimax",
+      "brand": "AgriMax",
+      "offer": "Agricultural equipment sales",
+      "audience": "Growers and agricultural distributors",
+      "income": "Agreed distribution margin or commission",
+      "channels": [
+        "LinkedIn",
+        "grower contacts"
+      ],
+      "destination": null,
+      "status": "prior distribution objective; authorization, stock, claims and terms unverified",
+      "priority": 3
+    },
+    {
+      "id": "gopc",
+      "brand": "GOPC",
+      "offer": "Packinghouse equipment sales and services",
+      "audience": "Florida packinghouses and produce operators",
+      "income": "Equipment sales or scoped service fees",
+      "channels": [
+        "LinkedIn",
+        "industry contacts"
+      ],
+      "destination": null,
+      "status": "existing campaign reference; keep separate from Mexausa; current service capacity and terms unverified",
+      "priority": 3
+    }
+  ]
+}
